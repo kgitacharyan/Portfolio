@@ -3,7 +3,7 @@ Personal portfolio featuring case studies of my 4 embedded systems internship pr
 
 # IOT Internship Portfolio
 
-Personal portfolio website containing detailed case studies for all **4 embedded systems internship projects** completed at **decodelab**, built around **ESP32**, **C++**, hardware simulation in **Wokwi**, and structured firmware validation.
+Personal portfolio website containing detailed case studies for all **4 IOT internship projects** completed at **decodelab**, built around **ESP32**, **C++**, hardware simulation in **Wokwi**, and structured firmware validation.
 
 - **Live Portfolio URL:** `https://kgitacharyan.github.io/portfolio/`
 - **GitHub Repository:** `https://github.com/kgitacharyan/portfolio`
