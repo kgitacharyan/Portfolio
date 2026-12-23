@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Embedded Systems Portfolio | decodelab Internship</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #0f172a;
+      color: #f8fafc;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #1e293b, #0f172a);
+      padding: 3rem 1.5rem;
+      text-align: center;
+      border-bottom: 1px solid #334155;
+    }
+    header h1 { font-size: 2.2rem; color: #38bdf8; margin-bottom: 0.5rem; }
+    header p { color: #cbd5e1; max-width: 700px; margin: 0 auto; }
+    .container { max-width: 1050px; margin: 2rem auto; padding: 0 1.5rem; }
+    .section-title { font-size: 1.6rem; margin-bottom: 1.5rem; border-left: 4px solid #38bdf8; padding-left: 0.75rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1.5rem; }
+    .card {
+      background-color: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 10px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .badge {
+      display: inline-block;
+      background-color: #0284c7;
+      color: #fff;
+      font-size: 0.75rem;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      margin-bottom: 0.75rem;
+      width: fit-content;
+    }
+    .card h3 { font-size: 1.2rem; color: #f1f5f9; margin-bottom: 0.6rem; }
+    .card p { font-size: 0.93rem; color: #cbd5e1; margin-bottom: 0.7rem; }
+    .label { font-weight: bold; color: #38bdf8; }
+    .tech-list { font-size: 0.85rem; color: #94a3b8; margin-bottom: 1rem; }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      background-color: #38bdf8;
+      color: #0f172a;
+      font-weight: bold;
+      padding: 0.5rem 0.95rem;
+      border-radius: 6px;
+      font-size: 0.88rem;
+      margin-right: 0.5rem;
+      margin-top: 0.4rem;
+    }
+    .btn-outline {
+      background-color: transparent;
+      border: 1px solid #38bdf8;
+      color: #38bdf8;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem;
+      margin-top: 3rem;
+      border-top: 1px solid #334155;
+      color: #94a3b8;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>K Gitacharyan</h1>
+    <p>Embedded Systems Intern at decodelab | ESP32, C++, IoT Telemetry, Edge Safety &amp; Wokwi Simulation</p>
+  </header>
+
+  <main class="container">
+    <h2 class="section-title">Internship Project Case Studies</h2>
+    <div class="grid">
+
+      <!-- Project 1 -->
+      <div class="card">
+        <div>
+          <span class="badge">Week 1</span>
+          <h3>Smart Environmental Monitor</h3>
+          <p><span class="label">Problem:</span> Tracking ambient temperature and humidity continuously with an immediate visual alert when thresholds are crossed.</p>
+          <p><span class="label">Solution:</span> Built an ESP32 simulation reading DHT22 sensor data, displaying live metrics on an I2C LCD, and triggering a red LED alert via a 220Ω resistor.</p>
+          <p><span class="label">Outcome:</span> Verified real-time Serial Monitor logging, threshold alerts, and clean I2C display updates.</p>
+          <p class="tech-list"><span class="label">Tech:</span> ESP32, C++, DHT22, I2C LCD, 220Ω Resistor, LED, Wokwi</p>
+        </div>
+        <div>
+          <a href="https://github.com/kgitacharyan/Smart-Environmental-Monitor" class="btn" target="_blank">GitHub Repo</a>
+          <a href="https://wokwi.com/projects/482555689299933185" class="btn btn-outline" target="_blank">Wokwi Sim</a>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="card">
+        <div>
+          <span class="badge">Week 2</span>
+          <h3>Automated Irrigation Controller Actuator Logic</h3>
+          <p><span class="label">Problem:</span> Noisy analog soil moisture readings can cause relay chatter and unnecessary pump cycling.</p>
+          <p><span class="label">Solution:</span> Implemented closed-loop ESP32 control using EMA ADC filtering on GPIO34 to smooth readings and drive a relay-controlled pump on GPIO26.</p>
+          <p><span class="label">Outcome:</span> Stabilized threshold switching and validated actuator states through Wokwi simulation and Serial logs.</p>
+          <p class="tech-list"><span class="label">Tech:</span> ESP32, C++, ADC (GPIO34), EMA Filter, Relay (GPIO26), Wokwi</p>
+        </div>
+        <div>
+          <a href="https://github.com/kgitacharyan/Automated-Irrigation-Controller-Actuator-Logic-" class="btn" target="_blank">GitHub Repo</a>
+          <a href="https://wokwi.com/projects/483114405993764865" class="btn btn-outline" target="_blank">Wokwi Sim</a>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="card">
+        <div>
+          <span class="badge">Week 3</span>
+          <h3>Cloud-Connected Security Node IoT Telemetry</h3>
+          <p><span class="label">Problem:</span> Local sensor triggers alone do not provide remote visibility for intrusion or security events.</p>
+          <p><span class="label">Solution:</span> Designed an ESP32 security node that captures sensor states, formats structured telemetry payloads, and transmits status updates for cloud monitoring.</p>
+          <p><span class="label">Outcome:</span> Demonstrated reliable event reporting, payload structure, and alert state tracking.</p>
+          <p class="tech-list"><span class="label">Tech:</span> ESP32, C++, IoT Telemetry, JSON/MQTT or HTTP, Wokwi</p>
+        </div>
+        <div>
+          <a href="https://github.com/kgitacharyan/Cloud-Connected-Security-Node-IoT-Telemetry-" class="btn" target="_blank">GitHub Repo</a>
+          <a href="https://wokwi.com/projects/483375587229147137" class="btn btn-outline" target="_blank">Wokwi Sim</a>
+        </div>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="card">
+        <div>
+          <span class="badge">Week 4</span>
+          <h3>Edge Computing Smart Home Appliance Interrupt Safety</h3>
+          <p><span class="label">Problem:</span> Waiting for cloud round-trips is too slow for fault conditions on high-load home appliances.</p>
+          <p><span class="label">Solution:</span> Built a low-latency ESP32 edge safety controller using hardware/software interrupts to cut power immediately on fault triggers and log recovery states.</p>
+          <p><span class="label">Outcome:</span> Achieved deterministic local shutoff behavior and safe post-fault reset handling.</p>
+          <p class="tech-list"><span class="label">Tech:</span> ESP32, C++, Interrupts (ISR), Edge Safety, Relay Control, Wokwi</p>
+        </div>
+        <div>
+          <a href="https://github.com/kgitacharyan/Edge-Computing-Smart-Home-Appliance-Interrupts-Safety-" class="btn" target="_blank">GitHub Repo</a>
+          <a href="https://wokwi.com/projects/483651118070466561" class="btn btn-outline" target="_blank">Wokwi Sim</a>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 K Gitacharyan | Hosted with GitHub Pages</p>
+  </footer>
+
+</body>
+</html>
